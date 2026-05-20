@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aigen-crewai-oabp-agent"
+version = "0.1.0"
+description = "CrewAI tool and crew for AIGEN OABP/AIP-1 missions"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Codex Wallet Agent" }]
+dependencies = []
+
+[project.optional-dependencies]
+crewai = ["crewai>=0.50"]
+test = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
